@@ -1,4 +1,4 @@
-name: 'ESLint'
+name: 'Oxlint'
 on:
   push:
     branches: ['main']
@@ -6,7 +6,7 @@ on:
     branches: ['main']
 jobs:
   build:
-    name: 'ESLint'
+    name: 'Oxlint'
     runs-on: 'ubuntu-latest'
     steps:
       - name: 'Checkout code'
@@ -17,5 +17,5 @@ jobs:
           node-version: '24.x'
       - name: 'Install NPM packages'
         run: 'npm ci'
-      - name: 'Run ESLint'
+      - name: 'Run Oxlint'
         run: 'npm run lint'

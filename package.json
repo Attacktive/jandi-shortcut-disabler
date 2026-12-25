@@ -6,7 +6,7 @@
 	"scripts": {
 		"build": "tsc --build",
 		"postbuild": "cp -r static/* dist",
-		"lint": "eslint"
+		"lint": "oxlint ."
 	},
 	"repository": {
 		"type": "git",
@@ -19,15 +19,9 @@
 	},
 	"homepage": "https://github.com/Attacktive/jandi-shortcut-disabler#readme",
 	"devDependencies": {
-		"@eslint/js": "^10.0.1",
 		"@types/chrome": "^0.3.10",
-		"@types/eslint": "^9.6.1",
 		"@types/jquery": "^4.0.1",
-		"@typescript-eslint/eslint-plugin": "^8.77.0",
-		"@typescript-eslint/parser": "^8.77.0",
-		"eslint": "^10.17.0",
-		"globals": "^17.15.1",
-		"typescript": "^6.0.3",
-		"typescript-eslint": "^8.77.0"
+		"oxlint": "^1.99.0",
+		"typescript": "^6.0.3"
 	}
 }

@@ -15,5 +15,8 @@
 			"chrome",
 			"jquery"
 		]
-	}
+	},
+	"include": [
+		"src"
+	]
 }
